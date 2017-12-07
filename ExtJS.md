@@ -1,3 +1,5 @@
+![인프런 ExtJS 이미지](https://www.inflearn.com/wp-content/uploads/sencha.jpg)
+
 ExtJS는 강력한 자바스크립트 UI 프레임워크입니다.
 
 그리드,차트,트리외에도 수백가지 컴포넌트들을 제공합니다.
