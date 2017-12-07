@@ -6,7 +6,7 @@ ExtJS는 강력한 자바스크립트 UI 프레임워크입니다.
 ExtJS는 오로지 자바스크립트로만 화면개발 및 기능을 구현합니다.
 즉, BODY 태그에 어떠한 HTML 코드도 들어가지 않습니다.
 
-ExtJS를 제공하는 Sencha 공식 페이지: [Sencha ExtJS](https://www.sencha.com/)
+ExtJS를 제공하는 Sencha 공식 페이지: [Sencha](https://www.sencha.com/)
 
 ExtJS 참고강의: [Inflearn Lecture](https://www.inflearn.com/course/sencha-extjs-6-%EA%B8%B0%EC%B4%88/)
 
