@@ -1,1 +1,1 @@
-[큐넷[(http://lux.cuenet.kr/94)
+[큐넷)(http://lux.cuenet.kr/94)
