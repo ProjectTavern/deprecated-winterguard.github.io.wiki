@@ -1,5 +1,6 @@
 Welcome to the Wiki wiki!
 
+[brew install vagrant & virtualbox](https://gist.github.com/rrgrs/9258511)
 ~~~
 if ! type "brew" > /dev/null; then
   ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)";
