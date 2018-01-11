@@ -13,3 +13,5 @@ brew cask install virtualbox;
 
 [윤님 블로그](http://blog.hyeyoonjung.com/2017/05/22/how-to-write-posts/)<br>
 [삽질DJ님 블로그: 부트 적용하기](http://sapzildj.github.io/etc/2015/08/10/Jekyll_Bootstrap)
+
+[필독서들!](https://docs.google.com/spreadsheets/d/1sQQmSalRUcPXFz8uJodAcxrad_19oHAlvCSj35VVX3c/edit?ts=5a34be2b#gid=0)
