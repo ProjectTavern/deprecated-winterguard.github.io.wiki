@@ -18,3 +18,5 @@ brew cask install virtualbox;
 [삽질DJ님 블로그: 부트 적용하기](http://sapzildj.github.io/etc/2015/08/10/Jekyll_Bootstrap)
 
 [필독서들!](https://docs.google.com/spreadsheets/d/1sQQmSalRUcPXFz8uJodAcxrad_19oHAlvCSj35VVX3c/edit?ts=5a34be2b#gid=0)
+
+[CREATE JIG](https://www.youtube.com/watch?v=HpPFLVW-gfk&list=PL6EqdQtY18WtUkD4k0brHGaMvSZ85uOL8&index=1)
