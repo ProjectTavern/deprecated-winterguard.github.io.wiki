@@ -20,3 +20,6 @@ brew cask install virtualbox;
 [필독서들!](https://docs.google.com/spreadsheets/d/1sQQmSalRUcPXFz8uJodAcxrad_19oHAlvCSj35VVX3c/edit?ts=5a34be2b#gid=0)
 
 [CREATE JIG](https://www.youtube.com/watch?v=HpPFLVW-gfk&list=PL6EqdQtY18WtUkD4k0brHGaMvSZ85uOL8&index=1)
+
+
+[스칼라 도입을 회고.. 레이니즘](https://medium.com/rainist-engineering/스칼라의-도입을-회고하며-d491125abeb9)
