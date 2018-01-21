@@ -1,5 +1,3 @@
-하나를 배우면 열을 안다는 것을 재해석하고 싶다.
-
 하나를 모르면 열을 알 수 없다.
 그 하나를 아는 것이 중요한 것 같다.
 
@@ -27,3 +25,5 @@ brew cask install virtualbox;
 [깃허브 이슈](https://github.com/tadkim/infra/wiki/GitHub-::-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%82%AC%EC%9A%A9%EB%B2%95-1)
 
 [beatiful CSS](http://www.beautifulcss.com/archives/1263)
+
+[Javascript 모듈패턴](http://blog.javarouka.me/2012/02/javascripts-pattern-2-module-pattern.html): 외에 패턴에 관한 이야기들이 있다. 읽어보면 좋을듯. 유달리 다른 화질의 이질감이 느껴지는 건 왜일까?
