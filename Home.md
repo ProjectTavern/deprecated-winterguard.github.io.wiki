@@ -27,3 +27,5 @@ brew cask install virtualbox;
 [beatiful CSS](http://www.beautifulcss.com/archives/1263)
 
 [Javascript 모듈패턴](http://blog.javarouka.me/2012/02/javascripts-pattern-2-module-pattern.html): 외에 패턴에 관한 이야기들이 있다. 읽어보면 좋을듯. 유달리 다른 화질의 이질감이 느껴지는 건 왜일까?
+
+[CSS CONDITIONS](http://ibrahimovic.tistory.com/5)
