@@ -35,3 +35,4 @@ brew cask install virtualbox;
 [WindowWidth](http://zzznara2.tistory.com/622)
 
 - 위키 내부에서 href를 걸 때는 wiki/제목 의 형태로 주소가 걸려있기 때문에 그냥 제목만 url로 작성해주면 된다.
+- 깃허브페이버드마크다운....... 이 친구 target="_blank" 속성을 지원해주지 않는 것 같다.. ㅍ_ㅍ
