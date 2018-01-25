@@ -33,3 +33,5 @@ brew cask install virtualbox;
 [SASS](https://taegon.kim/archives/3667)
 
 [WindowWidth](http://zzznara2.tistory.com/622)
+
+- 위키 내부에서 href를 걸 때는 wiki/제목 의 형태로 주소가 걸려있기 때문에 그냥 제목만 url로 작성해주면 된다.
