@@ -39,3 +39,8 @@ brew cask install virtualbox;
 - Setting 소개란에 있는 [Bio](http://dic.daum.net/word/view.do?wordid=ekw000017433&q=biography) 는 [Biography](http://dic.daum.net/word/view.do?wordid=ekw000017433&q=biography)의 축약어인 것 같다.
 
 [SCALA framework PLAY!](https://www.playframework.com/)
+
+
+
+
+[STS 참조 사이트](http://cpdev.tistory.com/52?category=621940)
