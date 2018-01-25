@@ -1,0 +1,1 @@
+[Refference](https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-centos-7)
