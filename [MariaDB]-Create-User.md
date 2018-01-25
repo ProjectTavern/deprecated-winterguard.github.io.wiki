@@ -7,7 +7,7 @@ Query OK, 0 rows affected (0.00 sec)
 
 username은 사용할 계정 이름을 넣는 위치입니다.<br>
 password는 사용할 비밀번호를 넣을 위치입니다.<br>
-둘다 ''를 포함시켜 삽입해야 합니다.
+둘다 ' '를 포함시켜 삽입해야 합니다.
 
 특별히 주의해야할 점은 없지만, 'username' @ 'localhost' 로 분리가 되어있음을 주의하자.<br>
 'username@localhost'로 잘못 작성하면 실행되지 않고 오류가 나게 된다.
@@ -24,7 +24,7 @@ Query OK, 0 rows affected (0.00 sec)
 
 databasename은 미리 생성해 둔 데이터베이스의 이름을 입력합니다.<br>
 username에는 미리 생성해 둔 유저 계정의 이름을 입력합니다.<br>
-아까와는 다르게 username과 localhost에 ''를 삽입하지 않습니다.<br>
+아까와는 다르게 username과 localhost에 ' '를 삽입하지 않습니다.<br>
 
 이렇게 권한을 주는 설정까지 모두 끝났다면 확인을 해볼 차례입니다.
 
