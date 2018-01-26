@@ -9,6 +9,7 @@
 
 ![디비펑2](https://github.com/ClassOrder/classorder.github.io/blob/master/assets/Sharding/durangoPung2.jpeg)
 * Deadlock이 걸려있는 것을 확인해 볼 수 있다.
+* AWS를 사용한다고 한다.
 
 소문을 듣고 검색을 하다보니 [OKKY]()에서 이 내용을 확인하게 되었다.<br>
 여기서 이야기하고 싶은 Sharding에 대해서는 이야기로는 주워 들어 대강 어떤 것이다라는 것 정도만 알고 있었는데, [zepinos님의 댓글](https://okky.kr/article/438578?note=1366018)을 보고 포스팅을 해놓고 가끔 환기를 시키고 싶다는 생각이 들었다.
