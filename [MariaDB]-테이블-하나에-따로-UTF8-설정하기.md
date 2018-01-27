@@ -1,0 +1,3 @@
+~~~sql
+ALTER TABLE 테이블명 CONVERT TO CHARSET UTF8
+~~~
