@@ -1,14 +1,3 @@
-[초보개발자 이야기](http://ra2kstar.tistory.com/3)
-
-### 테이블 형식 변경하기
-~~~
-// Engine 사용
-ALTER TABLE 테이블명 ENGINE=형식;
-
-// Type 사용
-ALTER TABLE 테이블명 TYPE=형식; 
-~~~
-
 ### 테이블 이름 변경하기
 ~~~
 ALTER TABLE 테이블명 RENAME 바꿀이름
@@ -30,10 +19,10 @@ ALTER TABLE 테이블명 ADD COLUMN 컬럼이름 컬럼타입 FIRST;
 
 ### 컬럼 삭제하기
 ~~~
-ALTER TABLE 테이블명 DROP COLUMN 칼럼이름
+ALTER TABLE 테이블명 DROP COLUMN 컬럼이름
 ~~~
 
-### 칼럼 변경
+### 컬럼 변경
 ~~~
 ALTER TABLE 테이블명 MODIFY 컬럼이름 새컬럼타입
 
@@ -57,10 +46,19 @@ DROP INDEX 인덱스이름 ON 테이블명;
 
 ### 기본키(Primary Key) 지정하기 
 ~~~
-ALTER TABLE 테이블명 ADD PRIMARY KEY(칼럼이름) 컬럼이름
+ALTER TABLE 테이블명 ADD PRIMARY KEY(컬럼이름) 컬럼이름
 ~~~
 
 ### 기본키(Primary Key) 삭제
 ~~~
 ALTER TABLE 테이블명 DROP PRIMARY KEY
+~~~
+
+### 테이블 형식 변경하기
+~~~
+// Engine 사용
+ALTER TABLE 테이블명 ENGINE=형식;
+
+// Type 사용
+ALTER TABLE 테이블명 TYPE=형식; 
 ~~~
