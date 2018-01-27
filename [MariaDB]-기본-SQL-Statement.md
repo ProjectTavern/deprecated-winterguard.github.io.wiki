@@ -13,6 +13,11 @@ USE 데이터베이스명
 CREATE TABLE 테이블명 ( 컬럼명 컬럼속성 PRIMARY KEY, 컬럼명 VARCHAR(20) );
 ~~~
 
+### 테이블 삭제
+~~~sql
+DROP 테이블명;
+~~~
+
 ### 데이터 입력
 ~~~sql
 INSERT INTO 테이블명 VALUES ( 데이터값, 데이터값 );
