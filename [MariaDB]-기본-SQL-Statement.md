@@ -17,7 +17,9 @@ INSERT INTO 테이블명 VALUES ( 데이터값, 데이터값 );
 ~~~
 
 ### 데이터 조회
+~~~sql
 SELECT 컬럼명, 컬럼명 FROM mytable;
+~~~
 
 ### 조건에 맞는 데이터 조회
 ~~~sql
