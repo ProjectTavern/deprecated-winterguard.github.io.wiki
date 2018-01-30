@@ -1,5 +1,5 @@
-[번역: GAN 설명](http://keunwoochoi.blogspot.kr/2016/12/generative-adversarial-network-gan.html)
-[초짜 대학생이 설명하는 GAN](http://jaejunyoo.blogspot.com/2017/01/generative-adversarial-nets-1.html)
+[번역: GAN 설명](http://keunwoochoi.blogspot.kr/2016/12/generative-adversarial-network-gan.html)  
+[초짜 대학생이 설명하는 GAN](http://jaejunyoo.blogspot.com/2017/01/generative-adversarial-nets-1.html)  
 
 
 [Generative](http://dic.daum.net/word/view.do?wordid=ekw000069621&q=generative)  
