@@ -1,0 +1,1 @@
+[GAN](http://keunwoochoi.blogspot.kr/2016/12/generative-adversarial-network-gan.html)
