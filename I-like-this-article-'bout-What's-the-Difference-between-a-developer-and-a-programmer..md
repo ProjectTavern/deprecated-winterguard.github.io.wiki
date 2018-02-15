@@ -1,0 +1,1 @@
+https://blog.stafflink.ca/recruiting-tips/whats-the-difference-between-adeveloper-and-a-programmer#.WoXCP6hl-Uk
