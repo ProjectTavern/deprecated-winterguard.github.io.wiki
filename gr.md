@@ -1,0 +1,1 @@
+https://www.holaxprogramming.com/2015/05/29/spring-boot-and-loaded/
