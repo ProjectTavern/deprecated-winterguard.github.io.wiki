@@ -1,5 +1,3 @@
-하나를 모르면 열을 알 수 없다.
-그 하나를 아는 것이 중요한 것 같다.
 
 [brew install vagrant & virtualbox](https://gist.github.com/rrgrs/9258511)
 ~~~
