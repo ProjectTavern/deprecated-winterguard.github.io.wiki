@@ -1,1 +1,0 @@
-https://stackoverflow.com/questions/28969861/managing-jquery-plugin-dependency-in-webpack
