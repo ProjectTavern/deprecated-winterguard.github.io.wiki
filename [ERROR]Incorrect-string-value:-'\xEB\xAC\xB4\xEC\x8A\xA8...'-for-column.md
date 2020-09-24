@@ -1,1 +1,0 @@
-http://neep305.tistory.com/entry/MySQL-insert-query-%EC%8B%A4%ED%96%89%EC%8B%9C-ERROR-1366-HY000-incorrect-string-value-xEDx95x9CxECx9AxB0-for-column-itemName-at-row-1-%EC%97%90%EB%9F%AC-%EB%B0%9C%EC%83%9D%EC%8B%9C-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD-%EB%B0%A9%EB%B2%95
